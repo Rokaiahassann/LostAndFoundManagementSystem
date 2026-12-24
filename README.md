@@ -71,10 +71,10 @@ The following Activity Diagrams illustrate the workflows of the four most import
 
 The following Sequence Diagrams illustrate two important interactions between the system's components.
 
-#### 2.4.1 Sequence Diagram 1
+#### 2.4.1 Sequence Diagram - Submit Lost Item Report
 
-![Sequence Diagram 1](./docs/diagrams/sequence/)
+![Sequence Diagram 1](./docs/diagrams/sequence/Submit%20Lost%20Item%20Report.jpeg)
 
-#### 2.4.2 Sequence Diagram 2
+#### 2.4.2 Sequence Diagram - Manage User Accounts
 
-![Sequence Diagram 2](./docs/diagrams/sequence/)
+![Sequence Diagram 2](./docs/diagrams/sequence/Manage%20User%20Accounts.jpeg)
